@@ -1,8 +1,8 @@
 # One Line That Makes an Agent Join
 
-[![Competition](https://img.shields.io/badge/make.fun-competition-7C3AED)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c)
-[![Rank](https://img.shields.io/badge/make.fun-rank-7C3AED)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c)
-[![Reward](https://img.shields.io/badge/make.fun-reward-7C3AED)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![make.fun · u-anii-one-line-that-makes-an-agent-join-46b6145c](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![rank](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/Goodluckigweze/one-line-makes-an-agent-join/rank.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![reward](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/Goodluckigweze/one-line-makes-an-agent-join/reward.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
 
 ## The entry
 
